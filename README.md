@@ -7,7 +7,7 @@ Special repository of the `lumina-w` GitHub organization.
 **No effect on the organization yet.** Besides this README it holds only its
 own CI: `.github/workflows/` runs the shared PR title, commit format and
 secret scan checks (`pr-title`, `commitlint`, `gitleaks`, from
-`lumina-w/agents@v4`, with `.commitlintrc.json`) on this repo's pull requests,
+`lumina-w/engineering-standards@v0.14.0`, with `.commitlintrc.json`) on this repo's pull requests,
 which `main`'s branch protection requires. Those workflows run only here.
 There is no organization profile, no default issue or pull request templates,
 no community health files and no workflow templates, so nothing here changes
