@@ -4,10 +4,18 @@ Special repository of the `lumina-w` GitHub organization.
 
 ## Current state
 
-**Empty, with no effect on the organization.** Besides this README it holds no
-files: no organization profile, no default issue or pull request templates, no
-community health files and no workflow templates. Nothing here changes how any
-other repository of the organization behaves.
+**No effect on the organization yet.** Besides this README it holds only its
+own CI: `.github/workflows/` runs the shared PR title, commit format and
+secret scan checks (`pr-title`, `commitlint`, `gitleaks`, from
+`lumina-w/agents@v4`, with `.commitlintrc.json`) on this repo's pull requests,
+which `main`'s branch protection requires. Those workflows run only here.
+There is no organization profile, no default issue or pull request templates,
+no community health files and no workflow templates, so nothing here changes
+how any other repository of the organization behaves.
+
+Like every repo of the organization, `main` is protected: changes arrive by
+pull request with merge commits only (see `rules/main-only.json` in
+`lumina-w/engineering-standards`).
 
 ## What GitHub uses this repository for
 
