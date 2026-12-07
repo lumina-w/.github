@@ -66,7 +66,8 @@ commands are written; the README links here.
   `rules/repo-metadata.json` in `lumina-w/engineering-standards` and from
   those sites.
 - Brand colour of badges and accents: `#407bff`.
-- Images are copied from the public sites (`luminaw-page/public/`), not
+- Images are the English Open Graph images of `wavival/wavival.dev`
+  (`public/images/og-*-en.webp`), copied into `profile/assets/` rather than
   hotlinked, so the profile does not break when a site changes a path.
 
 ## Testing
@@ -92,5 +93,6 @@ and the docs table of contents check.
 | Repository | What crosses between them |
 |---|---|
 | `engineering-standards` | Shared workflows (pinned tag), templates, `repo-metadata.json`, the agent standard copy |
-| `luminaw-page` | Brand images and the public company description |
+| `luminaw-page` | The public company description |
+| `wavival/wavival.dev` | English images of the profile |
 | `terracore-page`, `okroot-page`, `mikairo-page`, `blog-w` | Public product descriptions and links shown in the profile |
