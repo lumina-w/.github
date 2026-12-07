@@ -9,7 +9,7 @@
 <a href="https://blog.luminaw.co/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Blog-blog.luminaw.co-407bff?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog"></a>
 <a href="https://www.linkedin.com/company/lumina-w" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-lumina--w-407bff?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
-Colombian software company based in Medellín. We build custom software, automations and digital systems for companies that need to move beyond manual processes, and we run our own B2B SaaS products.
+Colombian software company based in Medellín. We build custom software, automation and digital systems for companies that need to operate without manual processes, from Medellín for all of Colombia, and we run our own SaaS products.
 
 > Your operation does not need more software. It needs the right one.
 
@@ -37,7 +37,7 @@ Colombian software company based in Medellín. We build custom software, automat
 
 <a href="https://terracoreapp.co/" target="_blank" rel="noopener noreferrer"><img src="assets/preview-terracore.webp" alt="TerraCore: manage animals, production, inventory, health and finances from one place"></a>
 
-Offline-first farm management platform for Colombia. It brings livestock, crops, inventory, equipment, production, animal health and finances into one place, with site-level roles and permissions, and keeps working in the field without a connection.
+Farm management platform designed for mid-sized farms in Colombia. It centralizes animals, production, inventory, animal health and finances in one place, works without internet and syncs when the connection returns, so avoided losses turn into real return.
 
 <a href="https://terracoreapp.co/" target="_blank" rel="noopener noreferrer">View site</a> · <a href="https://app.terracoreapp.co/" target="_blank" rel="noopener noreferrer">View app</a> · <a href="https://docs.terracoreapp.co/" target="_blank" rel="noopener noreferrer">User guide</a>
 
@@ -45,13 +45,13 @@ Offline-first farm management platform for Colombia. It brings livestock, crops,
 
 <a href="https://okroot.co/" target="_blank" rel="noopener noreferrer"><img src="assets/preview-okroot.webp" alt="OKroot: photograph the label and find out in seconds if it is right for you"></a>
 
-Personalized nutrition app for people with celiac disease, diabetes or lactose intolerance, including combined conditions. It scans a product label and returns a safe, caution or unsafe verdict for the user's health profile, with a food journal that works offline, recipes and weekly insights.
+Personalized nutrition app for people with celiac disease, diabetes or lactose intolerance. Photograph any product label and its AI scanner tells you in seconds whether you can eat it, based on your profile. It adds a food journal that works offline, recipes that fit your profile and weekly insights.
 
 <a href="https://okroot.co/" target="_blank" rel="noopener noreferrer">View site</a> · <a href="https://app.okroot.co/" target="_blank" rel="noopener noreferrer">View app</a>
 
 ### Mi Kairo
 
-Offline-first habit tracker for mobile and desktop, installable as a PWA.
+Habit tracker that connects your habits to your calendar. Set a minimum for each habit and measure your real progress with focus sessions, streaks and weekly reports, on mobile and desktop.
 
 <a href="https://mikairo.co/" target="_blank" rel="noopener noreferrer">View site</a> · <a href="https://app.mikairo.co/" target="_blank" rel="noopener noreferrer">View app</a>
 
@@ -59,18 +59,19 @@ Offline-first habit tracker for mobile and desktop, installable as a PWA.
 
 <a href="https://blog.luminaw.co/" target="_blank" rel="noopener noreferrer"><img src="assets/preview-blog.webp" alt="Blog Lúmina W home page"></a>
 
-Bilingual blog about AI, design, software and cybersecurity, open to community articles that go through editorial review.
+AI, design and product development from inside Lúmina W: what we build, what we break and what we discover. Bilingual, and open to community articles that go through editorial review.
 
 <a href="https://blog.luminaw.co/" target="_blank" rel="noopener noreferrer">View site</a>
 
 ## How we build
 
-- **Security from the start**: secret scanning, dependency checks and security testing run in CI, not after launch.
+- **Security from the start**: secret scanning, dependency audits and code analysis run on every pull request, not after launch.
 - **One shared standard**: every repository follows the same git flow, commit format, CI checks and documentation rules, defined once in [`engineering-standards`](https://github.com/lumina-w/engineering-standards).
-- **One design system**: our interfaces are built from a shared component library, so every product stays consistent.
+- **Merged by checks, not by hand**: pull requests merge themselves once the required checks pass, with merge commits only; production releases wait for a person.
+- **One design system**: our interfaces are built from a shared React component library, so every product stays consistent.
 - **Offline-first where it matters**: products used in the field keep working without a connection and sync when it returns.
 
-Found a vulnerability in one of our repositories? Report it privately through the repository's **Security** tab, never in a public issue.
+Found a vulnerability in one of our repositories? Report it privately through the repository's **Security** tab, never in a public issue. See our [security policy](https://github.com/lumina-w/.github/blob/main/SECURITY.md).
 
 ## Contact
 
