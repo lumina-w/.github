@@ -2,14 +2,24 @@
 
 Special repository of the `lumina-w` GitHub organization.
 
+## Contents
+
+<!-- toc -->
+- [Current state](#current-state)
+- [What GitHub uses this repository for](#what-github-uses-this-repository-for)
+- [What does not belong here](#what-does-not-belong-here)
+- [Next steps](#next-steps)
+<!-- tocstop -->
+
 ## Current state
 
-**No effect on the organization yet.** Besides this README it holds only its
-own CI: `.github/workflows/` runs the shared PR title, commit format and
+It holds the organization profile and its own CI. `profile/README.md`, with
+its images in `profile/assets/`, is shown on the organization's public page
+(github.com/lumina-w). `.github/workflows/` runs the shared PR title, commit format and
 secret scan checks (`pr-title`, `commitlint`, `gitleaks`, from
-`lumina-w/engineering-standards@v0.14.0`, with `.commitlintrc.json`) on this repo's pull requests,
+`lumina-w/engineering-standards@v1.6.0`, with `.commitlintrc.json`) on this repo's pull requests,
 which `main`'s branch protection requires. Those workflows run only here.
-There is no organization profile, no default issue or pull request templates,
+There are no default issue or pull request templates,
 no community health files and no workflow templates, so nothing here changes
 how any other repository of the organization behaves.
 
@@ -20,7 +30,7 @@ pull request with merge commits only (see `rules/main-only.json` in
 ## What GitHub uses this repository for
 
 By GitHub convention, a public repository named `.github` in an organization
-provides organization-wide defaults. None of these exist yet:
+provides organization-wide defaults. Only `profile/README.md` exists today:
 
 | Path | What GitHub does with it |
 |---|---|
@@ -56,6 +66,7 @@ How the defaults behave:
 
 ## Next steps
 
-Nothing is planned yet. When the organization decides to add a profile,
-templates or community health files, they go in the paths listed above and
-this README is updated to list what exists.
+Nothing is planned yet. When the organization decides to add templates or
+community health files, they go in the paths listed above and this README is
+updated to list what exists. The profile is public: it only carries what the
+public sites already say.
