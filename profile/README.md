@@ -3,7 +3,7 @@
   Lúmina W
 </h1>
 
-![Lúmina W: custom software for operations that need to work, grow and evolve](assets/banner-luminaw.webp)
+![Lúmina W: your operation does not need more software, it needs the right one](assets/banner-luminaw.webp)
 
 <a href="https://luminaw.co/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Site-luminaw.co-407bff?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Site"></a>
 <a href="https://blog.luminaw.co/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Blog-blog.luminaw.co-407bff?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog"></a>
@@ -35,7 +35,7 @@ Colombian software company based in Medellín. We build custom software, automat
 
 ### TerraCore
 
-<a href="https://terracoreapp.co/" target="_blank" rel="noopener noreferrer"><img src="assets/preview-terracore.webp" alt="TerraCore: manage animals, production, inventory, health and finances from one place"></a>
+<a href="https://terracoreapp.co/" target="_blank" rel="noopener noreferrer"><img src="assets/preview-terracore.webp" alt="TerraCore: less paperwork, more farm. Manage animals, production, inventory, health and finances all in one place"></a>
 
 Farm management platform designed for mid-sized farms in Colombia. It centralizes animals, production, inventory, animal health and finances in one place, works without internet and syncs when the connection returns, so avoided losses turn into real return.
 
@@ -43,7 +43,7 @@ Farm management platform designed for mid-sized farms in Colombia. It centralize
 
 ### OKroot
 
-<a href="https://okroot.co/" target="_blank" rel="noopener noreferrer"><img src="assets/preview-okroot.webp" alt="OKroot: photograph the label and find out in seconds if it is right for you"></a>
+<a href="https://okroot.co/" target="_blank" rel="noopener noreferrer"><img src="assets/preview-okroot.webp" alt="OKroot: can I eat this? Photograph the label and find out in seconds if it is right for you"></a>
 
 Personalized nutrition app for people with celiac disease, diabetes or lactose intolerance. Photograph any product label and its AI scanner tells you in seconds whether you can eat it, based on your profile. It adds a food journal that works offline, recipes that fit your profile and weekly insights.
 
@@ -57,7 +57,7 @@ Habit tracker that connects your habits to your calendar. Set a minimum for each
 
 ### Blog Lúmina W
 
-<a href="https://blog.luminaw.co/" target="_blank" rel="noopener noreferrer"><img src="assets/preview-blog.webp" alt="Blog Lúmina W home page"></a>
+<a href="https://blog.luminaw.co/" target="_blank" rel="noopener noreferrer"><img src="assets/preview-blog.webp" alt="Lúmina W Blog: what we learn builds"></a>
 
 AI, design and product development from inside Lúmina W: what we build, what we break and what we discover. Bilingual, and open to community articles that go through editorial review.
 
