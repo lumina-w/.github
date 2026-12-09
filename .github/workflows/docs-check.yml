@@ -10,4 +10,4 @@ jobs:
   docs:
     permissions:
       contents: read
-    uses: lumina-w/engineering-standards/.github/workflows/shared-docs-check.yml@v1.15.8
+    uses: lumina-w/engineering-standards/.github/workflows/shared-docs-check.yml@v2.1.0
